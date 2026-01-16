@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1WEyRjDm0Joe6JF2V-2t8IiMfhlBtCojg
-
-## Run Locally
-
-**Prerequisites:**  Node.js
+# 🤖 Offline AI Architect
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+**Offline AI Architect** is a professional-grade web application that designs, configures, and generates modular Python code for building fully offline AI voice assistants. By bridging the gap between high-level configuration and hardware-specific inference, it allows anyone to deploy private, zero-latency AI agents on consumer-grade hardware.
+
+---
+
+## 🌟 Key Features
+
+- **Brain Config (LLM Selection):** Choose from optimized models like `Microsoft Phi-2`, `HuggingFace SmolLM`, or the industry-standard `Llama-3-8B (GGUF)`.
+- **Sensory Integration:** Configure STT (Speech-to-Text) using `Vosk` or `OpenAI Whisper` and TTS (Text-to-Speech) using `pyttsx3` or `Suno Bark`.
+- **Hardware-Aware Architecting:** Generates specific logic for 4-bit quantization and CPU/GPU acceleration (CUDA).
+- **Interactive Blueprints:** Real-time generation of self-contained Python scripts with built-in syntax highlighting.
+- **Privacy-First:** Every generated agent runs 100% locally with zero cloud dependencies.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React 19, TypeScript, Tailwind CSS.
+- **Logic Engine:** Google Gemini API (for advanced code synthesis).
+- **Syntax Highlighting:** Prism.js (Custom Night-Owl Theme).
+- **Icons & UI:** FontAwesome 6, Inter & Fira Code Typefaces.
+
+---
+
+## 🚀 Quick Start Guide
+
+### 1. Generate Your Blueprint
+Use the web interface to select your desired model configuration and hardware preferences. Click **"Generate Agent"** to receive your `assistant.py` script.
+
+### 2. Prepare the Environment
+Ensure you have Python 3.10+ installed. Create a fresh project directory:
+```bash
+mkdir MyLocalAI && cd MyLocalAI
