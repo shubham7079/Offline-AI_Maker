@@ -1,0 +1,5 @@
+{
+  "name": "Offline AI Architect",
+  "description": "A high-end React application that generates customized, modular Python code for building fully offline AI voice assistants using open-source libraries like Vosk, Transformers, and pyttsx3.",
+  "requestFramePermissions": []
+}
